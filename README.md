@@ -1,6 +1,6 @@
 ## Hi there, I'm Dalia 👋
 
-Welcome to my GitHub! I'm a **Full-Stack Developer** building modern web applications with **AI-assisted development** workflows at **HackYourFuture**.
+Welcome to my GitHub! I'm a **Full-Stack Developer** building modern web applications with **AI-assisted development** .
 
 Currently learning: **Microsoft Azure (AZ)** ☁️
 
