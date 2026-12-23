@@ -1,6 +1,8 @@
 ## Hi there, I'm Dalia 👋
 
-Welcome to my GitHub! I'm a developer learning and building with **AI-assisted development** at **HackYourFuture**.
+Welcome to my GitHub! I'm a **Full-Stack Developer** building modern web applications with **AI-assisted development** workflows at **HackYourFuture**.
+
+Currently learning: **Microsoft Azure (AZ)** ☁️
 
 ---
 
@@ -16,6 +18,11 @@ Welcome to my GitHub! I'm a developer learning and building with **AI-assisted d
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Cloud & DevOps
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 ### Tools & AI Workflow
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
